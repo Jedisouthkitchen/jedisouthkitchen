@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JeDi South Kitchen | Pure Veg South Indian</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fffdf6;
+  color: #333;
+}
+
+/* ── BANNER: compact, max 250px tall ── */
+.banner-wrap {
+  width: 100%;
+  max-height: 250px;
+  overflow: hidden;
+  display: block;
+  line-height: 0;
+}
+.banner-wrap img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+
+/* ── MAIN CONTENT ── */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 18px 20px 10px;
+}
+.section-title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 14px;
+  color: #2e7d32;
+}
+
+/* ── MENU GRID (3 x 2) ── */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.menu-item {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+.menu-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+.menu-item h3 {
+  margin: 8px 0 3px;
+  font-size: 14px;
+}
+.menu-item p {
+  padding: 0 10px 10px;
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* ── ORDER BUTTONS ── */
+.order {
+  text-align: center;
+  margin-top: 16px;
+  padding-bottom: 10px;
+}
+.order h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+.swiggy   { background: #fc8019; color: white; }
+.zomato   { background: #e23744; color: white; }
+.whatsapp { background: #25D366; color: white; }
+
+/* ── FOOTER ── */
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  .menu { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 460px) {
+  .menu { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="banner-wrap">
+  <img src="banner.png" alt="JeDi South Kitchen">
+</div>
+
+<div class="container">
+  <h2 class="section-title">Our Specialties</h2>
+  <div class="menu">
+    <div class="menu-item">
+      <img src="white-idli.png" alt="White Idli">
+      <h3>White Idli</h3>
+      <p>Soft steamed white idlis served with chutney and sambar.</p>
+    </div>
+    <div class="menu-item">
+      <img src="brown-fiber-idli.png" alt="Brown Fiber Idli">
+      <h3>Brown Fiber Idli</h3>
+      <p>Healthy fiber-rich idli made from millet / ragi.</p>
+    </div>
+    <div class="menu-item">
+      <img src="masala-idli.png" alt="Masala Idli">
+      <h3>Masala Idli</h3>
+      <p>Idlis tossed with spices, curry leaves and house masala.</p>
+    </div>
+    <div class="menu-item">
+      <img src="medu-vada.png" alt="Medu Vada">
+      <h3>Medu Vada</h3>
+      <p>Crispy urad dal vada served with coconut chutney.</p>
+    </div>
+    <div class="menu-item">
+      <img src="dosa.png" alt="Dosa">
+      <h3>Dosa</h3>
+      <p>Golden crispy dosa served with chutney and sambar.</p>
+    </div>
+    <div class="menu-item">
+      <img src="ven-pongal.png" alt="Ven Pongal">
+      <h3>Ven Pongal</h3>
+      <p>Classic pongal with ghee, pepper and cashews.</p>
+    </div>
+  </div>
+
+  <div class="order">
+    <h2>Order Now</h2>
+    <a class="btn swiggy"   href="#">Order on Swiggy</a>
+    <a class="btn zomato"   href="#">Order on Zomato</a>
+    <a class="btn whatsapp" href="#">Order on WhatsApp</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 JeDi South Kitchen &nbsp;|&nbsp; Pure Veg South Indian Cloud Kitchen
+</footer>
+
+</body>
+</html>
